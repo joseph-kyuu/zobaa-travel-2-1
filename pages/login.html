@@ -16,12 +16,13 @@
   <body>
     <%- include('./layout/header'); -%>
     <main>
-      <section class="p-13">
-        <div class="d-flex">
+      <!-- form -->
+      <section class="p-lg-13 py-13 px-9">
+        <div class="d-flex gap-3 flex-lg-row flex-column">
           <!-- 圖片 -->
-          <div class="mw-5">
+          <div>
             <img
-              class="rounded-5"
+              class="mw-lg-5 rounded-5"
               src="../assets/images/login/cover-1.png"
               alt="情境"
               title="情境"
@@ -33,11 +34,13 @@
           >
             <div class="flex-grow-1 mw-5">
               <!-- 標題 -->
-              <div class="mb-13">
-                <h2 class="fs-9 fw-bold">歡迎回來！</h2>
+              <div class="mb-sm-13 mb-4">
+                <h2 class="fs-sm-9 fs-2 fw-bold">歡迎回來！</h2>
               </div>
               <!-- 登入選項 -->
-              <ul class="list-unstyled mb-13 d-flex flex-column gap-3">
+              <ul
+                class="list-unstyled mb-sm-13 mb-4 d-flex flex-column gap-sm-3 gap-2"
+              >
                 <li class="w-100">
                   <button
                     class="btn btn-lg btn-secondary-custom w-100 d-flex justify-content-between border-neutral-40"
@@ -129,7 +132,7 @@
                 </li>
               </ul>
               <!-- 表單 -->
-              <form class="mb-13">
+              <form class="mb-sm-13 mb-4">
                 <div class="mb-3">
                   <h2 class="fs-6 fw-bold lh-base">或使用 ZOBAA 帳號登入</h2>
                 </div>
@@ -148,7 +151,7 @@
                     placeholder="請輸入電子信箱"
                   />
                 </div>
-                <div class="mb-3">
+                <div class="mb-sm-3 mb-2">
                   <label for="exampleInputEmail1" class="form-label">
                     <span class="fs-6 fw-regular text-neutral-80">密碼</span>
                     <sup class="text-semantic-alert-100">*</sup></label
@@ -160,7 +163,9 @@
                     placeholder="請輸入密碼"
                   />
                 </div>
-                <div class="mb-13 form-check d-flex justify-content-between">
+                <div
+                  class="mb-sm-13 mb-4 form-check d-flex justify-content-between"
+                >
                   <div>
                     <input
                       type="checkbox"
