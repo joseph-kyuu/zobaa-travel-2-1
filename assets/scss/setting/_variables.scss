@@ -325,7 +325,7 @@ $input-placeholder-color: $neutral-60;
 
 // focus
 $input-focus-border-color: $neutral-40;
-$input-focus-box-shadow: none;
+$input-focus-box-shadow: $neutral-40;
 
 // border
 $input-border-color: $neutral-40;
