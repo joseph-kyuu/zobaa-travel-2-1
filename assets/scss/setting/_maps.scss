@@ -90,7 +90,9 @@ $spacers: map-merge(
     // 162px
     20: $spacer-20,
     // 212px
-    21: $spacer-21
+    21: $spacer-21,
+    // 78px
+    22: $spacer-22
   )
 );
 
@@ -125,6 +127,14 @@ $max-width: (
   8: $max-width-746,
   9: $max-width-332,
   10: $max-width-40,
+  11: $max-width-64,
+  12: $max-width-480,
+  13: $max-width-856,
+  14: $max-width-200,
+  15: $max-width-120,
+  16: $max-width-584,
+  17: $max-width-824,
+  18: $max-width-132,
 );
 
 // BS5 沒有 maps
@@ -135,6 +145,7 @@ $min-width: (
   4: $min-width-300,
   5: $min-width-40,
   6: $min-width-278,
+  7: $min-width-120,
 );
 
 // BS5 沒有 maps
@@ -145,6 +156,7 @@ $max-height: (
 // BS5 沒有 maps
 $min-height: (
   1: $min-height-40,
+  2: $min-height-232,
 );
 
 // BS5 沒有 maps
@@ -152,12 +164,15 @@ $radius: (
   0: 0,
   1: $border-radius-sm,
   2: $border-radius,
+  // 8px
   3: $border-radius-lg,
+  // 16px
   4: $border-radius-xl,
   // 32px
   5: $border-radius-xxl,
   // 24px
   6: $border-radius-24,
+  // 20px
   7: $border-radius-20,
   circle: 50%,
   pill: $border-radius-pill,

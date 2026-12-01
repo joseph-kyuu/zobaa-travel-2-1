@@ -169,6 +169,8 @@ $spacer-19: $spacer-base * 6.25;
 $spacer-20: $spacer-base * 10.125;
 // 212px
 $spacer-21: $spacer-base * 13.25;
+// 78px
+$spacer-22: $spacer-base * 4.875;
 
 /* 
   ===============
@@ -209,6 +211,14 @@ $max-width-300: $spacer-base * 18.75;
 $max-width-746: $spacer-base * 46.625;
 $max-width-332: $spacer-base * 20.75;
 $max-width-40: $spacer-base * 2.5;
+$max-width-64: $spacer-base * 4;
+$max-width-480: $spacer-base * 30;
+$max-width-856: $spacer-base * 53.5;
+$max-width-200: $spacer-base * 12.5;
+$max-width-120: $spacer-base * 7.5;
+$max-width-584: $spacer-base * 36.5;
+$max-width-824: $spacer-base * 51.5;
+$max-width-132: $spacer-base * 8.25;
 
 /*
 ===========
@@ -221,6 +231,7 @@ $min-width-306: $spacer-base * 19.125;
 $min-width-300: $spacer-base * 18.75;
 $min-width-40: $spacer-base * 2.5;
 $min-width-278: $spacer-base * 17.375;
+$min-width-120: $spacer-base * 7.5;
 
 /*
 ===========
@@ -235,6 +246,7 @@ min-height
 ===========
 */
 $min-height-40: $spacer-base * 2.5;
+$min-height-232: $spacer-base * 14.5;
 
 /*
 ===========
@@ -318,9 +330,15 @@ $input-focus-box-shadow: none;
 // border
 $input-border-color: $neutral-40;
 
+// checked
+$form-check-input-width: 1.5rem;
+$form-check-padding-start: 0px;
+
+$form-check-input-checked-bg-color: $primary-100;
+
 /*
 ===========
-!!!!! badage !!!!!
+!!!!! badge !!!!!
 ===========
 */
 $badge-font-size: $font-size-base;
@@ -329,6 +347,26 @@ $badge-color: $primary-100;
 $badge-padding-y: $spacer-base * 0.5;
 $badge-padding-x: $spacer-base;
 $badge-border-radius: $border-radius-lg;
+
+/*
+===========
+!!!!! breadcrumb !!!!!
+===========
+*/
+// 12px
+$breadcrumb-item-padding-x: $spacer-9;
+$breadcrumb-divider-color: $neutral-60;
+$breadcrumb-active-color: $neutral-60;
+
+/*
+===========
+!!!!! table !!!!!
+===========
+*/
+$table-cell-padding-y: 1rem;
+$table-cell-padding-x: 1rem;
+$table-bg: $neutral-10;
+$table-border-color: $neutral-40;
 
 /*
 $border-radius-none: 0px; // 0px
